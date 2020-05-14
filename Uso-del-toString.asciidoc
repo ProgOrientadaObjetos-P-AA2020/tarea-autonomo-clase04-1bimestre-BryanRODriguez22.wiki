@@ -1,0 +1,44 @@
+# toString en Java
+
+El método toString es un método de la clase Object en Java, es una sintaxis que sirve mostrar la información completa de un objeto, es decir sus valores y atributos que se mencionan o se tiene dentro del objeto, es como usar explícitamente un System.out.println(), solo que en este caso no deberíamos poner información alguna, sino solo el nombre del objeto.
+
+## Sintaxis del to String  
+
+***Linea/Método Especifico***  
+
+
+public String toString (){  
+
+
+        String envio="El automovil se ubica "+ciudad+" "+provincia+" con "+ placa+" año  " +
+                "y valor de "+precio;
+
+**Programa Desarrollado**
+    
+
+ public class Automovil {
+ 
+    public static void main(String[] args) {
+ 
+        //OBJETOS
+        Empleado automovil1=new Empleado("Toyota", "Loja", LBC3245, 23000);
+        Empleado automovil2=new Empleado("Chevrolet", "Guayas", GGR342, 17500);
+       
+ 
+        //Uso string
+        System.out.println(automovil1.toString());
+        System.out.println(automovil2.toString());
+      
+    }
+ 
+}
+         return informacion;
+   }   
+
+**Bibliografia**
+
+- Método toString para clases en Java | Disco Duro de Roer. (2020). Retrieved 14 May 2020, from https://www.discoduroderoer.es/funcion-tostring-para-clases-en-java/
+
+-  Aprende a utilizar el método toString() en Java - JavAutodidacta. (2020). Retrieved 14 May 2020, from https://javautodidacta.es/metodo-tostring-java/
+
+      
